@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+venv/
+ENV/
+env/
+.env
+
+# Streamlit
+.streamlit/
+
+# Large project-specific data files (too big for GitHub)
+merged_data.csv
+2EE8E200
+*.xlsx
+all_institutions(*).json
+#all_institutions.json
+
+# Raw/Unprocessed datasets (if not needed for app)
+#1_dataset.csv
+#2_dataset.csv
+#3_dataset.csv
+*merged_20*.csv
+20*_second.csv
+
+# Local/Scratch files
+scratch/
+text.txt
+*.html
+
+# Keep only necessary data
+!final_merged_all_years.csv
+!all_regions.json
